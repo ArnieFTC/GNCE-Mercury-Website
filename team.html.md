@@ -131,7 +131,7 @@ CAD · Outreach
 - Experience building and competing with VEX V5
 - Leads sponsor outreach for the 2026–27 season
 
-> Sponsors don’t bite… usually… unless u call a guy “Ms.” for 5 emails and his colleague finally decides to correct u
+> Sponsors don’t bite… usually… unless u call a guy “Ms.” for 5 emails and his colleague finally decides to correct u^
 
 [Email Margaret about sponsoring](mailto:margaret@mercury26413.org?subject=Sponsoring%20GNCE%20Mercury)
 
