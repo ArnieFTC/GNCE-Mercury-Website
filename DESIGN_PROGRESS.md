@@ -21,6 +21,21 @@ site after mclaren.com/racing/formula-1 (square corners, a floating white header
 capitals with a lighter second line, square buttons with a drawn arrow). The four sponsorship tiers wear the
 colours of their names. Work is committed straight to `main`, Andy's standing instruction; `main` is the live site._
 
+## Event banner: a countdown to WNEU Qualifier 1 (2026-12-09, Arnie)
+
+Arnie asked for "a banner at the top running across the length of the screen with a live timer counting down to
+12/13 at 8:00 that says countdown to wneu qualifier". Built as one setting, `BANNER` in `js/main.js` (under
+`SEASON`), drawn by `part("event-banner")` on every page between the skip link and the header:
+- a full-width Stage-black strip (not the season yellow, which vanished against the yellow page heads), the label
+  in small capitals and the time in the season colour with tabular figures; it scrolls away, the header still sticks;
+- the numbers tick each second but are `aria-hidden`; screen readers get a "Next event" region with the label and
+  the date once ("Sunday, December 13, 8:00 AM");
+- on the day it reads "WNEU Qualifier is today"; from the next day (Eastern) it is not drawn at all. `at: ""` turns
+  it off. The header's scrolled state now waits until the banner has scrolled past.
+- Checked at 320, 390, 768 and 1440 (two lines under ~600px, no sideways scroll), with `?now=` before, on and after
+  the day, keyboard (the skip link is still the first stop). No skills were invoked for this small change; the live
+  site could not be checked from the build machine's network, which blocks the domain as newly registered.
+
 ## What happened
 
 1. **Rounds 1–3 (earlier on 2026-11-03)** refined the old dark "Rolex-style" design: commits `9a8dc6e`,

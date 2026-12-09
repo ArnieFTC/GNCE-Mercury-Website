@@ -16,6 +16,16 @@ const SEASON = {
   ],
 };
 
+// EVENT BANNER: a full-width strip above the header on every page, counting down live to `at`
+// ("YYYY-MM-DDTHH:MM", Eastern time). On the day it shows `today`; the day after, it disappears by itself.
+// To turn it off, set at: "".
+const BANNER = {
+  label: "Countdown to WNEU Qualifier",
+  at: "2026-12-13T08:00",
+  today: "WNEU Qualifier is today",
+  when: "Sunday, December 13, 8:00 AM",
+};
+
 const NAV = [
   { label: "Seasons",   href: "seasons.html",   page: "seasons" },
   { label: "Team",      href: "team.html",      page: "team" },
@@ -185,9 +195,48 @@ part("header", () => {
   });
   // once the page scrolls under it, the bar gains its shadow (and the strip beside it lets the page show)
   let ticking = false;
-  const tint = () => { header.classList.toggle("is-scrolled", scrollY > 8); ticking = false; };
+  // (with the event banner above it, the bar only reaches the top once the banner has scrolled away)
+  const tint = () => {
+    const banner = document.querySelector(".event-banner");
+    header.classList.toggle("is-scrolled", scrollY > (banner ? banner.offsetHeight : 0) + 8);
+    ticking = false;
+  };
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(tint); } }, { passive: true });
   tint();
+});
+
+// ---------- Event banner: a live countdown above the header (BANNER, at the top) ----------
+// The numbers tick every second but are hidden from screen readers, which get the label and the date once.
+part("event-banner", () => {
+  if (!BANNER.at) return;
+  const header = document.querySelector(".site-header");
+  if (!header) return;
+  const [d, t = "00:00"] = BANNER.at.split("T");
+  const [h, m] = t.split(":").map(Number);
+  const start = toDate(d) + (h * 60 + m) * 60000;
+  const dayEnd = toDate(d) + DAY;
+  if (easternNow() >= dayEnd) return;
+  const el = document.createElement("div");
+  el.className = "event-banner";
+  el.setAttribute("role", "region");
+  el.setAttribute("aria-label", "Next event");
+  el.innerHTML = `<div class="container event-banner-row"><span class="eb-label"></span><span class="eb-time" aria-hidden="true"></span><span class="visually-hidden">${esc(BANNER.when)}</span></div>`;
+  const label = el.querySelector(".eb-label");
+  const time = el.querySelector(".eb-time");
+  const pad = n => String(n).padStart(2, "0");
+  let timer;
+  const tick = () => {
+    const now = easternNow();
+    if (now >= dayEnd) { clearInterval(timer); el.remove(); return; }
+    if (now >= start) { label.textContent = BANNER.today; time.hidden = true; return; }
+    const s = Math.floor((start - now) / 1000);
+    const days = Math.floor(s / 86400), hrs = Math.floor(s / 3600) % 24, mins = Math.floor(s / 60) % 60, secs = s % 60;
+    label.textContent = BANNER.label;
+    time.textContent = `${days ? days + "d " : ""}${pad(hrs)}h ${pad(mins)}m ${pad(secs)}s`;
+  };
+  tick();
+  header.before(el);
+  timer = setInterval(tick, 1000);
 });
 
 // ---------- Footer: sponsors on every page ----------
