@@ -16,11 +16,11 @@ const SEASON = {
   ],
 };
 
-// EVENT BANNER: a full-width strip above the header on every page, counting down live to `at`
+// EVENT BANNER: a full-width strip above the header on every page: a live countdown to `at`, then `label`
 // ("YYYY-MM-DDTHH:MM", Eastern time). On the day it shows `today`; the day after, it disappears by itself.
 // To turn it off, set at: "".
 const BANNER = {
-  label: "Countdown to WNEU Qualifier:",
+  label: "till WNEU Qualifier",
   at: "2026-12-13T08:00",
   today: "WNEU Qualifier is today",
   when: "Sunday, December 13, 8:00 AM",
@@ -220,18 +220,22 @@ part("event-banner", () => {
   el.className = "event-banner";
   el.setAttribute("role", "region");
   el.setAttribute("aria-label", "Next event");
-  el.innerHTML = `<div class="container event-banner-row"><span class="eb-label"></span><span class="eb-time" aria-hidden="true"></span><span class="visually-hidden">${esc(BANNER.when)}</span></div>`;
+  el.innerHTML = `<div class="container event-banner-row"><span class="eb-time" aria-hidden="true"></span><span class="eb-label"></span><span class="visually-hidden eb-sr"></span></div>`;
   const label = el.querySelector(".eb-label");
   const time = el.querySelector(".eb-time");
+  const sr = el.querySelector(".eb-sr");
   const pad = n => String(n).padStart(2, "0");
   let timer;
   const tick = () => {
     const now = easternNow();
     if (now >= dayEnd) { clearInterval(timer); el.remove(); return; }
-    if (now >= start) { label.textContent = BANNER.today; time.hidden = true; return; }
+    if (now >= start) { label.textContent = BANNER.today; label.removeAttribute("aria-hidden"); time.hidden = true; sr.textContent = ""; return; }
     const s = Math.floor((start - now) / 1000);
     const days = Math.floor(s / 86400), hrs = Math.floor(s / 3600) % 24, mins = Math.floor(s / 60) % 60, secs = s % 60;
     label.textContent = BANNER.label;
+    // screen readers get one plain sentence instead of the ticking numbers
+    label.setAttribute("aria-hidden", "true");
+    sr.textContent = `${BANNER.today.replace(/ is today$/, "")}: ${BANNER.when}`;
     time.textContent = `${days ? days + "d " : ""}${pad(hrs)}h ${pad(mins)}m ${pad(secs)}s`;
   };
   tick();
