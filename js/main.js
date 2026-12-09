@@ -20,7 +20,7 @@ const SEASON = {
 // ("YYYY-MM-DDTHH:MM", Eastern time). On the day it shows `today`; the day after, it disappears by itself.
 // To turn it off, set at: "".
 const BANNER = {
-  label: "Countdown to WNEU Qualifier",
+  label: "Countdown to WNEU Qualifier:",
   at: "2026-12-13T08:00",
   today: "WNEU Qualifier is today",
   when: "Sunday, December 13, 8:00 AM",
