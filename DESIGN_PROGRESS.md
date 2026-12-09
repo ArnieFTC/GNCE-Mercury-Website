@@ -26,7 +26,8 @@ colours of their names. Work is committed straight to `main`, Andy's standing in
 Arnie asked for "a banner at the top running across the length of the screen with a live timer counting down to
 12/13 at 8:00 that says countdown to wneu qualifier". Built as one setting, `BANNER` in `js/main.js` (under
 `SEASON`), drawn by `part("event-banner")` on every page between the skip link and the header:
-- a full-width Stage-black strip (not the season yellow, which vanished against the yellow page heads), the label
+- a full-width Stage-black strip (not the season yellow, which vanished against the yellow page heads), made larger the
+  same day at Arnie's request (label 15-19px, time 20-28px, about 70px tall on desktop), the label
   in small capitals and the time in the season colour with tabular figures; it scrolls away, the header still sticks;
 - the numbers tick each second but are `aria-hidden`; screen readers get a "Next event" region with the label and
   the date once ("Sunday, December 13, 8:00 AM");

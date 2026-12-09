@@ -193,9 +193,9 @@ h2.h3 { font-size: var(--fs-md); letter-spacing: -0.012em; }
 .site-header .bar { display: flex; align-items: center; gap: 18px; height: var(--header-h); }
 /* ---------- Event banner: a live countdown across the top of every page (BANNER in js/main.js) ---------- */
 .event-banner { background: var(--stage); color: var(--on-stage); }
-.event-banner-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 14px; padding-block: 9px; text-align: center; }
-.eb-label { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
-.eb-time { font-size: var(--fs-sm); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--season); }
+.event-banner-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 18px; padding-block: 14px; text-align: center; }
+.eb-label { font-size: clamp(0.9375rem, 0.8rem + 0.5vw, 1.1875rem); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.eb-time { font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--season); }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--on-stage); text-decoration: none; margin-right: auto; }
 .brand:hover { color: #fff; }
 .brand img { width: 30px; height: auto; }
