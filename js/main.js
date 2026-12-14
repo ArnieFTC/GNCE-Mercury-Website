@@ -104,15 +104,14 @@ const seasonPoints = () => {
     return { ...p, past, today, next, days: Math.ceil((p.day - now) / DAY) };
   });
 };
-// "Today: …", "WNEU Qualifier 1, Sunday, December 13 (in 12 days)", or null once the season is over
+// "Today: …", "Coastal Current Clash Qualifier, Saturday, January 23", or null once the season is over
 const nextEvent = () => {
   const pts = seasonPoints().slice(1);
   const today = pts.find(p => p.today);
   if (today) return { text: `Today: ${today.name}`, short: `Today: ${today.name}` };
   const next = pts.find(p => p.next);
   if (!next) return null;
-  const when = next.days === 1 ? "tomorrow" : `in ${plural(next.days, "day")}`;
-  return { text: `${next.name}, ${fmt(next.day, LONG)} (${when})`, short: `${next.name}, ${fmt(next.day, SHORT)}` };
+  return { text: `${next.name}, ${fmt(next.day, LONG)}`, short: `${next.name}, ${fmt(next.day, SHORT)}` };
 };
 
 // ---------- Header ----------
@@ -321,7 +320,7 @@ part("supporters", () => {
 
 // ---------- Season calendar + next event ----------
 // <ol class="calendar" data-calendar></ol> lists the season from SEASON above.
-// <span data-next-event></span> is filled with the next event and how far away it is.
+// <span data-next-event></span> is filled with the next event and its date.
 part("calendar", () => {
   const pts = seasonPoints();
   document.querySelectorAll("[data-calendar]").forEach(el => {
