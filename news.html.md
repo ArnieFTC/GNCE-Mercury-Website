@@ -58,7 +58,7 @@ Oct 25, 2026 · Competition
 
 We attended the scrimmage hosted by Ghost Robotics at Westford High School, and here we got our first in-competition hive tip of this season!
 
-[Follow the build of The Mercinator](https://mercury26413.org/seasons/2026-2027.html)
+[Follow the build of The Hornet](https://mercury26413.org/seasons/2026-2027.html)
 
 ## Build with us, or help us get to the next event
 

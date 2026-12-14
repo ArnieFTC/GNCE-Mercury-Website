@@ -39,7 +39,7 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 ## [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html)
 
-2026–27, this season: The Mercinator (V1.5) scores pollen into the Hive with an undershooter on a turret that keeps it aimed while we drive.
+2026–27, this season: The Hornet (V1.5) scores pollen into the Hive with an undershooter on a turret that keeps it aimed while we drive.
 
 - Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance, 1st pick; Think Award
 - Next · **See the season calendar below** · Our next qualifier
@@ -73,7 +73,7 @@ Every qualifier and championship we have competed at, since our first qualifier 
 
 ## Our 2026–27 season calendar
 
-[Follow the build of The Mercinator](https://mercury26413.org/seasons/2026-2027.html)
+[Follow the build of The Hornet](https://mercury26413.org/seasons/2026-2027.html)
 
 Season calendar, oldest first, in Massachusetts (Eastern) time. The next event is the first date that hasn't passed yet.
 

@@ -92,7 +92,7 @@ We design, build, wire, and program a new robot every season.
 
 - [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html), 2024–25, our rookie season
 - [DECODE](https://mercury26413.org/seasons/2025-2026.html), 2025–26, our second season
-- [The Mercinator](https://mercury26413.org/seasons/2026-2027.html), our BIOBUZZ robot for 2026–27, in progress
+- [The Hornet](https://mercury26413.org/seasons/2026-2027.html), our BIOBUZZ robot for 2026–27
 
 [See all 3 seasons](https://mercury26413.org/seasons.html)
 

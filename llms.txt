@@ -20,7 +20,7 @@ Every page is also available as Markdown: add `.md` to a page's `.html` address 
 ## Seasons and robots
 
 - [Seasons | GNCE Mercury](https://mercury26413.org/seasons.html.md): Every GNCE Mercury robot and every qualifier we’ve competed at.
-- [2026–2027 Season | GNCE Mercury](https://mercury26413.org/seasons/2026-2027.html.md): GNCE Mercury’s 2026–27 BIOBUZZ season and The Mercinator.
+- [2026–2027 Season | GNCE Mercury](https://mercury26413.org/seasons/2026-2027.html.md): GNCE Mercury’s 2026–27 BIOBUZZ season and The Hornet.
 - [2025–2026 Season | GNCE Mercury](https://mercury26413.org/seasons/2025-2026.html.md): GNCE Mercury’s 2025–26 DECODE robot: Sustain Award and a trip to MA States.
 - [2024–2025 Season | GNCE Mercury](https://mercury26413.org/seasons/2024-2025.html.md): GNCE Mercury’s 2024–25 INTO THE DEEP robot and rookie season.
 
