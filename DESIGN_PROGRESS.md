@@ -28,6 +28,9 @@ robot is "V1.5"; say what it does, never how (e.g. "shooting on the move", not t
 not its CAD). Updated: the BIOBUZZ page's robot text, spec sheet (10 rows) and season facts; the home BIOBUZZ card
 (sub line and three specs); the Seasons row. The photos on the BIOBUZZ page are still of V1 and say so; the
 portfolio's V1.5 renders are credited to Ethan Z. of GNCE Onyx, so ask before using them (blocker: a V1.5 photo).
+Corrections the same day (Arnie): top speed is the measured `maxAchievableForwardVelocity`, 74.66 in/s, in
+`pedro/Constants.java` of GNCE/Mercury-Biobuzz (inches: `globalDistanceUnit` INCH), not the portfolio's calculated
+2.37 m/s; spec values separate their parts with semicolons ("About 0.15 s; 2.3× faster than V1"), not commas.
 
 ## WNEU Qualifier 1 results (2026-12-13, Arnie)
 

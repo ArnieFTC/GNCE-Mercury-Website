@@ -252,16 +252,16 @@ Version 1.5 replaces the first version’s overshooter with an undershooter that
 
 GNCE Mercury, FTC 26413 · BIOBUZZ, 2026–27
 
-**How it scores:** Pollen into the Hive, all match  
-**Drivetrain:** Mecanum, 2.37 m/s top speed  
-**Intake:** Full width, pollen only; turns nectar away  
-**Transfer:** About 0.15 s, 2.3× faster than V1  
-**Shooter:** Undershooter: four pollen in about 0.15 s  
+**How it scores:** Pollen into the Hive; all match  
+**Drivetrain:** Mecanum; about 75 in/s top speed  
+**Intake:** Full width; pollen only; turns nectar away  
+**Transfer:** About 0.15 s; 2.3× faster than V1  
+**Shooter:** Undershooter; four pollen in about 0.15 s  
 **Turret:** Tracks the Hive while we drive  
 **Flower Looter:** Lowers by itself at a flower  
-**Accuracy:** 93% of shots scored within 2 m (testing)  
+**Accuracy:** 93% of shots scored within 2 m; from testing  
 **Autonomous:** Three autos to fit our partner; 96% success in practice  
-**Software:** Pedro Pathing, Pinpoint odometry, shooting on the move, auto-park
+**Software:** Pedro Pathing; Pinpoint odometry; shooting on the move; auto-park
 
 Version 1.5, from our 2026–27 engineering portfolio
 
