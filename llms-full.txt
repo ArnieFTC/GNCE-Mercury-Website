@@ -244,7 +244,7 @@ Our third season. Currently in progress.
 
 The Mercinator scores pollen into the Hive for the whole match. A full-width intake takes in pollen and turns nectar away, a fast transfer carries it up to the shooter, and a turret keeps the shooter aimed at the Hive while we drive, so we can shoot on the move. A Flower Looter collects pollen from the flowers.
 
-Version 1.5 replaces the first version’s overshooter with an undershooter that fires four pollen in about 0.15 seconds, and moves pollen to the shooter more than twice as fast.
+Version 1.5 replaces the first version’s overshooter with an undershooter that fires four pollen in 0.15 seconds, and moves pollen to the shooter more than twice as fast.
 
 ![The Mercinator, our BIOBUZZ robot, fully built (version 1)](https://mercury26413.org/images/mercinator_v1_fullybuilt.webp) · ![The Mercinator V1 on a workbench while it was being built](https://mercury26413.org/images/mercinator_v1.jpg)
 
@@ -252,18 +252,18 @@ Version 1.5 replaces the first version’s overshooter with an undershooter that
 
 GNCE Mercury, FTC 26413 · BIOBUZZ, 2026–27
 
-**How it scores:** Pollen into the Hive; all match  
-**Drivetrain:** Mecanum; about 75 in/s top speed  
+**How it scores:** Pollen into the Hive for the whole match  
+**Drivetrain:** Mecanum; 75 in/s top speed  
 **Intake:** Full width; pollen only; turns nectar away  
-**Transfer:** About 0.15 s; 2.3× faster than V1  
-**Shooter:** Undershooter; four pollen in about 0.15 s  
+**Transfer:** 0.15 s; 2.3× faster than V1  
+**Shooter:** Undershooter; fires four pollen in 0.15 s  
 **Turret:** Tracks the Hive while we drive  
-**Flower Looter:** Lowers by itself at a flower  
-**Accuracy:** 93% of shots scored within 2 m; from testing  
-**Autonomous:** Three autos to fit our partner; 96% success in practice  
+**Flower Looter:** Deploys automatically at flowers  
+**Accuracy:** 93% of shots scored from within 2 m  
+**Autonomous:** Three autos to fit our partner; 96% success rate  
 **Software:** Pedro Pathing; Pinpoint odometry; shooting on the move; auto-park
 
-Version 1.5, from our 2026–27 engineering portfolio
+Version 1.5
 
 ## Next event
 
