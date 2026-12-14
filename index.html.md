@@ -151,7 +151,7 @@ Dec 13, 2026 · Competition
 
 ### [Winning alliance and Think Award at WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
 
-After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+Electrical problems held us back in our first four qualification matches. We kept at it, fixed them, and won our last two, then joined Wolfpack Machina as their first pick and swept the playoffs.
 
 Nov 20, 2026 · Sponsors
 

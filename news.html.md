@@ -14,9 +14,9 @@ Thank-yous to our sponsors and updates from the team, newest first.
 
 Dec 13, 2026 · Competition
 
-After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+Electrical problems held us back in our first four qualification matches. We kept at it, fixed them, and won our last two, then joined Wolfpack Machina as their first pick and swept the playoffs.
 
-We finished qualification 4th, with four wins and two losses, and were the first pick of Wolfpack Machina (18438). Our alliance won all three playoff matches: 252–96, 174–121 and 202–57. We also won the Think Award.
+We finished qualification 4th with a 4-2 record. Our alliance with Wolfpack Machina (18438) won all three playoff matches, 252–96, 174–121 and 202–57, and we also took home the Think Award.
 
 [See every match](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13)
 
