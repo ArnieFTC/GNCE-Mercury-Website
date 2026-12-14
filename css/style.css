@@ -582,6 +582,13 @@ figcaption { font-size: 0.875rem; color: var(--steel); margin-top: 12px; line-he
 .event dt { color: var(--steel); font-size: var(--fs-sm); }
 .event dd { margin: 0; font-weight: 600; }
 .event dd .dia { margin-right: 8px; transform: translateY(-2px); }
+/* an event's full match list, folded away under its summary (seasons/2026-2027.html) */
+.match-list { margin-top: 16px; }
+.match-list summary { cursor: pointer; font-weight: 600; width: fit-content; min-height: 24px; }
+.match-list ol { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; font-size: var(--fs-sm); }
+.match-list li b { margin-right: 6px; }
+.match-list .mr-won { font-weight: 700; }
+.match-list .mr-lost { color: var(--steel); }
 .event dd .no-record, .event dd [aria-hidden="true"] { color: var(--steel); }
 .empty-note { padding: 24px 26px; border-radius: var(--r-md); background: var(--alu); color: var(--steel); }
 

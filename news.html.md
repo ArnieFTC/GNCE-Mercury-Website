@@ -8,6 +8,18 @@ url: https://mercury26413.org/news.html
 
 Thank-yous to our sponsors and updates from the team, newest first.
 
+## Winning alliance and Think Award at WNEU Qualifier 1
+
+![The Mercinator, our BIOBUZZ robot (version 1)](https://mercury26413.org/images/mercinator_v1_fullybuilt.webp)
+
+Dec 13, 2026 · Competition
+
+After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+
+We finished qualification 4th, with four wins and two losses, and were the first pick of Wolfpack Machina (18438). Our alliance won all three playoff matches: 252–96, 174–121 and 202–57. We also won the Think Award.
+
+[See every match](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13)
+
 ## Thank you, Latent Tech
 
 ![Latent Tech logo](https://mercury26413.org/images/sponsors/latent-tech-banner.png)

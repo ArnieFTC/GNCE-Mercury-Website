@@ -41,7 +41,8 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 2026–27, this season: The Mercinator (version 1) is a pollen-only robot built on the same ideas as the DECODE robot we took to States.
 
-- Next · **See the season calendar below** · No qualifiers yet this season
+- Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance, 1st pick; Think Award
+- Next · **See the season calendar below** · Our next qualifier
 
 **Drivetrain:** Mecanum  
 **Intake:** Compliant gecko and vector wheels  
@@ -55,10 +56,11 @@ Supported by **VulcanForms, Latent Tech, SolidWorks, Weston Owl and WEEFC**
 
 ## The record so far
 
-Every qualifier and championship we have competed at, from our first qualifier in February 2025 to the Massachusetts State Championship.
+Every qualifier and championship we have competed at, since our first qualifier in February 2025.
 
 | Date | Event | Result | Robot |
 | --- | --- | --- | --- |
+| Dec 13, 2026 | [WNEU Qualifier 1](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13) | Winning alliance, 1st pick; Think Award | [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html) |
 | Mar 15, 2026 | [Massachusetts State Championship](https://mercury26413.org/seasons/2025-2026.html#event-2026-03-15) | Competed after qualifying through our Ryken RoboBowl result | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
 | Jan 24, 2026 | [WNEU Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2026-01-24) | Sustain Award | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
 | Dec 14, 2025 | [Ryken RoboBowl Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2025-12-14) | Winning alliance, 1st pick | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
@@ -145,17 +147,17 @@ We toured VulcanForms, a Massachusetts company that makes metal parts with 3D pr
 
 [All news](https://mercury26413.org/news.html)
 
+Dec 13, 2026 · Competition
+
+### [Winning alliance and Think Award at WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
+
+After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+
 Nov 20, 2026 · Sponsors
 
 ### [Thank you, Latent Tech](https://mercury26413.org/news.html#latent-tech)
 
 Thank you to Latent Tech for sponsoring our 2026–27 season with $7,500 at the Platinum level, the highest of our four sponsorship tiers.
-
-Nov 3, 2026 · Sponsors
-
-### [Thank you, VulcanForms](https://mercury26413.org/news.html#vulcanforms-platinum)
-
-Thank you to VulcanForms for applying to sponsor our 2026–27 season with $10,000 at the Platinum level, the highest of our four sponsorship tiers.
 
 ## Build with us, or help us get to the next event
 

@@ -21,6 +21,20 @@ site after mclaren.com/racing/formula-1 (square corners, a floating white header
 capitals with a lighter second line, square buttons with a drawn arrow). The four sponsorship tiers wear the
 colours of their names. Work is committed straight to `main`, Andy's standing instruction; `main` is the live site._
 
+## WNEU Qualifier 1 results (2026-12-13, Arnie)
+
+From the event's match results Arnie sent (4th after qualification, 4-2-0, 3.17 RP, 38.45 npOPR, 85.67 npAVG;
+1st pick of Wolfpack Machina 18438, playoffs 252-96, 174-121, 202-57; Think Award) and his summary sentence:
+- `seasons/2026-2027.html`: the first BIOBUZZ event (`#event-2026-12-13`), with all nine matches folded under a
+  `<details class="match-list">` (new styles after `.event dd .dia`). Team 28211's name was cut off in the source,
+  so only its number is shown.
+- `index.html`: the line-up now opens on BIOBUZZ (`data-default="2026"`, as "Next action" 7 planned); the BIOBUZZ
+  card lists the result; a new first row in "The record so far"; the latest-news cards are the new post and Latent
+  Tech (VulcanForms dropped off). `seasons.html`: the BIOBUZZ row mentions the result.
+- `news.html`: a post, `#wneu-qualifier-1`, using the robot photo until there is one from the event (blocker).
+- Checked by injecting the new markup into the live page (the build machine's local servers stall on large files),
+  at 320, 390, 768 and 1440. Not stated anywhere: whether this result qualifies the team for States (not given).
+
 ## Event banner: a countdown to WNEU Qualifier 1 (2026-12-09, Arnie)
 
 Arnie asked for "a banner at the top running across the length of the screen with a live timer counting down to

@@ -42,7 +42,8 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 2026–27, this season: The Mercinator (version 1) is a pollen-only robot built on the same ideas as the DECODE robot we took to States.
 
-- Next · **See the season calendar below** · No qualifiers yet this season
+- Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance, 1st pick; Think Award
+- Next · **See the season calendar below** · Our next qualifier
 
 **Drivetrain:** Mecanum  
 **Intake:** Compliant gecko and vector wheels  
@@ -56,10 +57,11 @@ Supported by **VulcanForms, Latent Tech, SolidWorks, Weston Owl and WEEFC**
 
 ## The record so far
 
-Every qualifier and championship we have competed at, from our first qualifier in February 2025 to the Massachusetts State Championship.
+Every qualifier and championship we have competed at, since our first qualifier in February 2025.
 
 | Date | Event | Result | Robot |
 | --- | --- | --- | --- |
+| Dec 13, 2026 | [WNEU Qualifier 1](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13) | Winning alliance, 1st pick; Think Award | [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html) |
 | Mar 15, 2026 | [Massachusetts State Championship](https://mercury26413.org/seasons/2025-2026.html#event-2026-03-15) | Competed after qualifying through our Ryken RoboBowl result | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
 | Jan 24, 2026 | [WNEU Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2026-01-24) | Sustain Award | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
 | Dec 14, 2025 | [Ryken RoboBowl Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2025-12-14) | Winning alliance, 1st pick | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
@@ -146,17 +148,17 @@ We toured VulcanForms, a Massachusetts company that makes metal parts with 3D pr
 
 [All news](https://mercury26413.org/news.html)
 
+Dec 13, 2026 · Competition
+
+### [Winning alliance and Think Award at WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
+
+After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+
 Nov 20, 2026 · Sponsors
 
 ### [Thank you, Latent Tech](https://mercury26413.org/news.html#latent-tech)
 
 Thank you to Latent Tech for sponsoring our 2026–27 season with $7,500 at the Platinum level, the highest of our four sponsorship tiers.
-
-Nov 3, 2026 · Sponsors
-
-### [Thank you, VulcanForms](https://mercury26413.org/news.html#vulcanforms-platinum)
-
-Thank you to VulcanForms for applying to sponsor our 2026–27 season with $10,000 at the Platinum level, the highest of our four sponsorship tiers.
 
 ## Build with us, or help us get to the next event
 
@@ -193,7 +195,7 @@ Pick a season to see that year’s robot and every qualifier we competed at.
 
 1. ## [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html)
 
-   Our third season, 2026–27, now in progress. Robot: The Mercinator
+   Our third season, 2026–27, now in progress: winning alliance and Think Award at WNEU Qualifier 1. Robot: The Mercinator
 
    [Follow the build](https://mercury26413.org/seasons/2026-2027.html)
 2. ## [DECODE](https://mercury26413.org/seasons/2025-2026.html)
@@ -269,7 +271,29 @@ Season calendar, oldest first, in Massachusetts (Eastern) time. The next event i
 
 ## Events
 
-No qualifiers yet this season. Results will show up here after our first event.
+1. Dec 13, 2026
+
+   ### WNEU Qualifier 1
+
+   After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+
+   All nine matches
+
+   1. **Q-3** Won 48–46 with Brookline Bots (17218), against GNCE Onyx (37122) and 28211
+   2. **Q-5** Lost 50–58 with Panda Express (26624), against Academy 2031 (39207) and Yaki Bits (36610)
+   3. **Q-11** Won 58–55 with Circuit Central (36543), against Phantom Robotics (24605) and Big Green (7245)
+   4. **Q-15** Lost 41–112 with Cardinal Coders (21332), against Yaki Bots (23256) and Eaglebrook Eagles (15943)
+   5. **Q-21** Won 219–91 with Wolfpack Machina (18438), against Brookline Bots (17218) and Circuit Central (36543)
+   6. **Q-24** Won 98–66 with HARE BEARS 26 (23985), against Mechanical Mounties 1 (25730) and Saint John’s Shogun (27598)
+   7. **Playoff M-1** Won 252–96 with Wolfpack Machina (18438), against Eaglebrook Eagles (15943) and Yaki Bits (36610)
+   8. **Playoff M-4** Won 174–121 with Wolfpack Machina (18438), against Ghost Robotics (3565) and GNCE Onyx (37122)
+   9. **Playoff M-6** Won 202–57 with Wolfpack Machina (18438), against Saint John’s Shogun (27598) and Yaki Bots (23256)
+
+   **Rank:** 4th after qualification (4-2-0)  
+   **Stats:** 3.17 RP, 38.45 npOPR, 85.67 npAVG  
+   **Alliance:** Winning alliance, 1st pick of Wolfpack Machina (18438)  
+   **Playoffs:** Won all three: 252–96, 174–121, 202–57  
+   **Awards:** Think Award Winning alliance
 
 [Previous season, 2025–26, our second · **DECODE** · Our second season: Sustain Award and a trip to States. · See how we built it](https://mercury26413.org/seasons/2025-2026.html)
 
@@ -835,6 +859,18 @@ Sponsorship funds cover outreach like our summer camp and FLL coaching, as well 
 # News
 
 Thank-yous to our sponsors and updates from the team, newest first.
+
+## Winning alliance and Think Award at WNEU Qualifier 1
+
+![The Mercinator, our BIOBUZZ robot (version 1)](https://mercury26413.org/images/mercinator_v1_fullybuilt.webp)
+
+Dec 13, 2026 · Competition
+
+After having electrical issues for the first four qualification matches, we were able to persevere, resolve our issues, and ended up alliancing with Wolfpack Machina to sweep the playoffs.
+
+We finished qualification 4th, with four wins and two losses, and were the first pick of Wolfpack Machina (18438). Our alliance won all three playoff matches: 252–96, 174–121 and 202–57. We also won the Think Award.
+
+[See every match](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13)
 
 ## Thank you, Latent Tech
 
