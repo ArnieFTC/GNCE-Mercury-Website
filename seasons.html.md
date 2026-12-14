@@ -10,7 +10,7 @@ Pick a season to see that year’s robot and every qualifier we competed at.
 
 1. ## [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html)
 
-   Our third season, 2026–27, now in progress: winning alliance and Think Award at WNEU Qualifier 1. Robot: The Mercinator
+   Our third season, 2026–27, now in progress: winning alliance and Think Award at WNEU Qualifier 1. Robot: The Mercinator (V1.5)
 
    [Follow the build](https://mercury26413.org/seasons/2026-2027.html)
 2. ## [DECODE](https://mercury26413.org/seasons/2025-2026.html)

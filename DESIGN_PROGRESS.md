@@ -21,6 +21,14 @@ site after mclaren.com/racing/formula-1 (square corners, a floating white header
 capitals with a lighter second line, square buttons with a drawn arrow). The four sponsorship tiers wear the
 colours of their names. Work is committed straight to `main`, Andy's standing instruction; `main` is the live site._
 
+## The Mercinator V1.5 (2026-12-14, Arnie)
+
+From the team's 2026-27 engineering portfolio (BioBuzz Portfolio.pdf, 16 pages; not in the repo). Arnie: the current
+robot is "V1.5"; say what it does, never how (e.g. "shooting on the move", not the virtual goal; "undershooter",
+not its CAD). Updated: the BIOBUZZ page's robot text, spec sheet (10 rows) and season facts; the home BIOBUZZ card
+(sub line and three specs); the Seasons row. The photos on the BIOBUZZ page are still of V1 and say so; the
+portfolio's V1.5 renders are credited to Ethan Z. of GNCE Onyx, so ask before using them (blocker: a V1.5 photo).
+
 ## WNEU Qualifier 1 results (2026-12-13, Arnie)
 
 From the event's match results Arnie sent (4th after qualification, 4-2-0, 3.17 RP, 38.45 npOPR, 85.67 npAVG;

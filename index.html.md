@@ -39,14 +39,14 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 ## [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html)
 
-2026–27, this season: The Mercinator (version 1) is a pollen-only robot built on the same ideas as the DECODE robot we took to States.
+2026–27, this season: The Mercinator (V1.5) scores pollen into the Hive with an undershooter on a turret that keeps it aimed while we drive.
 
 - Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance, 1st pick; Think Award
 - Next · **See the season calendar below** · Our next qualifier
 
-**Drivetrain:** Mecanum  
-**Intake:** Compliant gecko and vector wheels  
-**Software:** Pedro Pathing 3.0
+**Shooter:** Four pollen in 0.15 s  
+**Accuracy:** 93% within 2 m  
+**Software:** Shooting on the move
 
 [Follow the build](https://mercury26413.org/seasons/2026-2027.html)
 
