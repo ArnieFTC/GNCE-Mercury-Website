@@ -8,6 +8,18 @@ url: https://mercury26413.org/news.html
 
 Thank-yous to our sponsors and updates from the team, newest first.
 
+## Top 10 duo in the world with Wolfpack Machina
+
+![FTSee's Global Best Duo by Region chart for BIOBUZZ week 13, December 13, 2026. Number 10: Wolfpack Machina (18438) and GNCE Mercury (26413), US/MA, WNEU Qualifier 1, 252 non-penalty points: 51 in autonomous and 201 in teleop.](https://mercury26413.org/images/ftsee-best-duo-week13.webp)
+
+Dec 14, 2026 · Competition
+
+Our alliance with Wolfpack Machina at WNEU Qualifier 1 ranked 10th in the world on FTSee’s Global Best Duo by Region list for week 13, representing Massachusetts.
+
+Together we scored 252 points without penalties in one match: 51 in autonomous and 201 in teleop.
+
+[Read about WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
+
 ## Winning alliance and Think Award at WNEU Qualifier 1
 
 ![The Hornet, our BIOBUZZ robot (version 1.5), lit green in the dark](https://mercury26413.org/images/hornet_v1-5.jpg)

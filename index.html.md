@@ -147,17 +147,17 @@ We toured VulcanForms, a Massachusetts company that makes metal parts with 3D pr
 
 [All news](https://mercury26413.org/news.html)
 
+Dec 14, 2026 · Competition
+
+### [Top 10 duo in the world with Wolfpack Machina](https://mercury26413.org/news.html#ftsee-best-duo)
+
+Our alliance with Wolfpack Machina at WNEU Qualifier 1 ranked 10th in the world on FTSee’s Global Best Duo by Region list for week 13, representing Massachusetts.
+
 Dec 13, 2026 · Competition
 
 ### [Winning alliance and Think Award at WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
 
 Electrical problems held us back in our first four qualification matches. We kept at it, fixed them, and won our last two, then joined Wolfpack Machina as their first pick and swept the playoffs.
-
-Nov 20, 2026 · Sponsors
-
-### [Thank you, Latent Tech](https://mercury26413.org/news.html#latent-tech)
-
-Thank you to Latent Tech for sponsoring our 2026–27 season with $7,500 at the Platinum level, the highest of our four sponsorship tiers.
 
 ## Build with us, or help us get to the next event
 
