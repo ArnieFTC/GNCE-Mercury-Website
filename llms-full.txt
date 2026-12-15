@@ -246,9 +246,13 @@ The Hornet scores pollen into the Hive for the whole match. A full-width intake 
 
 The Hornet replaces the overshooter on The Mercinator (V1) with an undershooter that fires four pollen in 0.15 seconds, and moves pollen to the shooter more than twice as fast.
 
-![The Mercinator, our BIOBUZZ robot, fully built (version 1)](https://mercury26413.org/images/mercinator_v1_fullybuilt.webp) · ![The Mercinator V1 on a workbench while it was being built](https://mercury26413.org/images/mercinator_v1.jpg)
+![The Hornet, our BIOBUZZ robot (version 1.5), lit green in the dark](https://mercury26413.org/images/hornet_v1-5.jpg) · ![The Hornet piled high with yellow pollen and red and blue nectar](https://mercury26413.org/images/hornet_v1-5_pollen.jpg)
 
-*The Mercinator, version 1, our first build of the season: fully built (left) and on the workbench (right).*
+*The Hornet (V1.5), and the same robot buried in pollen and nectar.*
+
+![The Hornet beside the robot of our sister team, GNCE Organized Anarchy](https://mercury26413.org/images/hornet_v1-5_with_organized_anarchy.webp)
+
+*The Hornet (left) with the robot of our sister team, GNCE Organized Anarchy (right).*
 
 GNCE Mercury, FTC 26413 · BIOBUZZ, 2026–27
 
@@ -867,7 +871,7 @@ Thank-yous to our sponsors and updates from the team, newest first.
 
 ## Winning alliance and Think Award at WNEU Qualifier 1
 
-![The Mercinator, our BIOBUZZ robot (version 1)](https://mercury26413.org/images/mercinator_v1_fullybuilt.webp)
+![The Hornet, our BIOBUZZ robot (version 1.5), lit green in the dark](https://mercury26413.org/images/hornet_v1-5.jpg)
 
 Dec 13, 2026 · Competition
 

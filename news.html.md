@@ -10,7 +10,7 @@ Thank-yous to our sponsors and updates from the team, newest first.
 
 ## Winning alliance and Think Award at WNEU Qualifier 1
 
-![The Mercinator, our BIOBUZZ robot (version 1)](https://mercury26413.org/images/mercinator_v1_fullybuilt.webp)
+![The Hornet, our BIOBUZZ robot (version 1.5), lit green in the dark](https://mercury26413.org/images/hornet_v1-5.jpg)
 
 Dec 13, 2026 · Competition
 
