@@ -233,7 +233,7 @@ Donations pay for robot parts, competition registration, and travel.
 
 Our third season. Currently in progress.
 
-![The Mercinator, our BIOBUZZ robot (version 1)](https://mercury26413.org/images/mercinator-v1-cut.webp)
+![The Hornet, our BIOBUZZ robot (version 1.5)](https://mercury26413.org/images/hornet-v1-5-cut.webp)
 
 **Season:** 2026–27; 3rd Season  
 **Robot:** The Hornet; Version 1.5
