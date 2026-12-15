@@ -100,7 +100,7 @@ We design, build, wire, and program a new robot every season.
 
 - **Think Award**  
   WNEU Qualifier, Feb 23, 2025
-- **Winning alliance, 1st pick**  
+- **Winning alliance; 1st Pick**  
   Ryken RoboBowl Qualifier, Dec 14, 2025
 - **Sustain Award**  
   WNEU Qualifier, Jan 24, 2026

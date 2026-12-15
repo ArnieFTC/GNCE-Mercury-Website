@@ -15,7 +15,7 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 2024–25, our rookie season: an evolving robot built to collect samples and hang specimens.
 
 - Feb 22, 2025 · **MA Hawk Nest Havoc! Xaverian Qualifier** · Competed
-- Feb 23, 2025 · **WNEU Qualifier** · Think Award, made playoffs
+- Feb 23, 2025 · **WNEU Qualifier** · Think Award; Made playoffs
 
 **Intake:** Extending claw with wrist  
 **Scoring:** Specimen lift and gripper  
@@ -27,13 +27,13 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 2025–26, our second season: Sustain Award, first pick on the winning alliance, and a trip to MA States.
 
-- Dec 14, 2025 · **Ryken RoboBowl Qualifier** · Winning alliance, 1st pick
+- Dec 14, 2025 · **Ryken RoboBowl Qualifier** · Winning alliance; 1st Pick
 - Jan 24, 2026 · **WNEU Qualifier** · Sustain Award
 - Mar 15, 2026 · **Massachusetts State Championship** · Qualified through our Ryken RoboBowl result
 
-**Transfer:** Custom rails, 0.34 s  
+**Transfer:** Custom rails; 0.34 s  
 **Shooter:** Flywheel on a 360° turret  
-**Vision:** Limelight, PD tracking
+**Vision:** Limelight; PD tracking
 
 [See how we built it](https://mercury26413.org/seasons/2025-2026.html)
 
@@ -41,7 +41,7 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 2026–27, this season: The Hornet (V1.5) scores pollen into the Hive with an undershooter on a turret that keeps it aimed while we drive.
 
-- Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance, 1st pick; Think Award
+- Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance; 1st Pick; Think Award
 - Next · **See the season calendar below** · Our next qualifier
 
 **Shooter:** Four pollen in 0.15 s  
@@ -60,11 +60,11 @@ Every qualifier and championship we have competed at, since our first qualifier 
 
 | Date | Event | Result | Robot |
 | --- | --- | --- | --- |
-| Dec 13, 2026 | [WNEU Qualifier 1](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13) | Winning alliance, 1st pick; Think Award | [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html) |
+| Dec 13, 2026 | [WNEU Qualifier 1](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13) | Winning alliance; 1st Pick; Think Award | [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html) |
 | Mar 15, 2026 | [Massachusetts State Championship](https://mercury26413.org/seasons/2025-2026.html#event-2026-03-15) | Competed after qualifying through our Ryken RoboBowl result | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
 | Jan 24, 2026 | [WNEU Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2026-01-24) | Sustain Award | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
-| Dec 14, 2025 | [Ryken RoboBowl Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2025-12-14) | Winning alliance, 1st pick | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
-| Feb 23, 2025 | [WNEU Qualifier](https://mercury26413.org/seasons/2024-2025.html#event-2025-02-23) | Think Award, made playoffs | [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html) |
+| Dec 14, 2025 | [Ryken RoboBowl Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2025-12-14) | Winning alliance; 1st Pick | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
+| Feb 23, 2025 | [WNEU Qualifier](https://mercury26413.org/seasons/2024-2025.html#event-2025-02-23) | Think Award; Made playoffs | [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html) |
 | Feb 22, 2025 | [MA Hawk Nest Havoc! Xaverian Qualifier](https://mercury26413.org/seasons/2024-2025.html#event-2025-02-22) | Competed | [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html) |
 
 **Students directly impacted:** [1,000](https://mercury26413.org/outreach.html)  

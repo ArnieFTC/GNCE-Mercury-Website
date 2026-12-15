@@ -16,7 +16,7 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 2024–25, our rookie season: an evolving robot built to collect samples and hang specimens.
 
 - Feb 22, 2025 · **MA Hawk Nest Havoc! Xaverian Qualifier** · Competed
-- Feb 23, 2025 · **WNEU Qualifier** · Think Award, made playoffs
+- Feb 23, 2025 · **WNEU Qualifier** · Think Award; Made playoffs
 
 **Intake:** Extending claw with wrist  
 **Scoring:** Specimen lift and gripper  
@@ -28,13 +28,13 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 2025–26, our second season: Sustain Award, first pick on the winning alliance, and a trip to MA States.
 
-- Dec 14, 2025 · **Ryken RoboBowl Qualifier** · Winning alliance, 1st pick
+- Dec 14, 2025 · **Ryken RoboBowl Qualifier** · Winning alliance; 1st Pick
 - Jan 24, 2026 · **WNEU Qualifier** · Sustain Award
 - Mar 15, 2026 · **Massachusetts State Championship** · Qualified through our Ryken RoboBowl result
 
-**Transfer:** Custom rails, 0.34 s  
+**Transfer:** Custom rails; 0.34 s  
 **Shooter:** Flywheel on a 360° turret  
-**Vision:** Limelight, PD tracking
+**Vision:** Limelight; PD tracking
 
 [See how we built it](https://mercury26413.org/seasons/2025-2026.html)
 
@@ -42,7 +42,7 @@ A high school **FIRST Tech Challenge** team in Weston, Massachusetts: team 26413
 
 2026–27, this season: The Hornet (V1.5) scores pollen into the Hive with an undershooter on a turret that keeps it aimed while we drive.
 
-- Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance, 1st pick; Think Award
+- Dec 13, 2026 · **WNEU Qualifier 1** · Winning alliance; 1st Pick; Think Award
 - Next · **See the season calendar below** · Our next qualifier
 
 **Shooter:** Four pollen in 0.15 s  
@@ -61,11 +61,11 @@ Every qualifier and championship we have competed at, since our first qualifier 
 
 | Date | Event | Result | Robot |
 | --- | --- | --- | --- |
-| Dec 13, 2026 | [WNEU Qualifier 1](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13) | Winning alliance, 1st pick; Think Award | [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html) |
+| Dec 13, 2026 | [WNEU Qualifier 1](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13) | Winning alliance; 1st Pick; Think Award | [BIOBUZZ](https://mercury26413.org/seasons/2026-2027.html) |
 | Mar 15, 2026 | [Massachusetts State Championship](https://mercury26413.org/seasons/2025-2026.html#event-2026-03-15) | Competed after qualifying through our Ryken RoboBowl result | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
 | Jan 24, 2026 | [WNEU Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2026-01-24) | Sustain Award | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
-| Dec 14, 2025 | [Ryken RoboBowl Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2025-12-14) | Winning alliance, 1st pick | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
-| Feb 23, 2025 | [WNEU Qualifier](https://mercury26413.org/seasons/2024-2025.html#event-2025-02-23) | Think Award, made playoffs | [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html) |
+| Dec 14, 2025 | [Ryken RoboBowl Qualifier](https://mercury26413.org/seasons/2025-2026.html#event-2025-12-14) | Winning alliance; 1st Pick | [DECODE](https://mercury26413.org/seasons/2025-2026.html) |
+| Feb 23, 2025 | [WNEU Qualifier](https://mercury26413.org/seasons/2024-2025.html#event-2025-02-23) | Think Award; Made playoffs | [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html) |
 | Feb 22, 2025 | [MA Hawk Nest Havoc! Xaverian Qualifier](https://mercury26413.org/seasons/2024-2025.html#event-2025-02-22) | Competed | [INTO THE DEEP](https://mercury26413.org/seasons/2024-2025.html) |
 
 **Students directly impacted:** [1,000](https://mercury26413.org/outreach.html)  
@@ -235,8 +235,8 @@ Our third season. Currently in progress.
 
 ![The Mercinator, our BIOBUZZ robot (version 1)](https://mercury26413.org/images/mercinator-v1-cut.webp)
 
-**Season:** 2026–27, our third  
-**Robot:** The Hornet, version 1.5
+**Season:** 2026–27; 3rd Season  
+**Robot:** The Hornet; Version 1.5
 
 ## The robot
 
@@ -258,14 +258,14 @@ GNCE Mercury, FTC 26413 · BIOBUZZ, 2026–27
 
 **How it scores:** Pollen into the Hive for the whole match  
 **Drivetrain:** Mecanum; 75 in/s top speed  
-**Intake:** Full width; pollen only; turns nectar away  
+**Intake:** Full width; Pollen only; Turns nectar away  
 **Transfer:** 0.15 s; 2.3× faster than V1  
-**Shooter:** Undershooter; fires four pollen in 0.15 s  
+**Shooter:** Undershooter; Fires four pollen in 0.15 s  
 **Turret:** Tracks the Hive while we drive  
 **Flower Looter:** Deploys automatically at flowers  
 **Accuracy:** 93% of shots scored from within 2 m  
-**Autonomous:** Three autos to fit our partner; one Hive tip in 96% of runs  
-**Software:** Pedro Pathing; Pinpoint odometry; shooting on the move; auto-park
+**Autonomous:** Three autos to fit our partner; One Hive tip in 96% of runs  
+**Software:** Pedro Pathing; Pinpoint odometry; Shooting on the move; Auto-park
 
 ## Next event
 
@@ -299,9 +299,9 @@ Season calendar, oldest first, in Massachusetts (Eastern) time. The next event i
    9. **Playoff M-6** Won 202–57 with Wolfpack Machina (18438), against Saint John’s Shogun (27598) and Yaki Bots (23256)
 
    **Rank:** 4th after qualification (4-2-0)  
-   **Stats:** 3.17 RP, 38.45 npOPR, 85.67 npAVG  
-   **Alliance:** Winning alliance, 1st pick of Wolfpack Machina (18438)  
-   **Playoffs:** Won all three: 252–96, 174–121, 202–57  
+   **Stats:** 3.17 RP; 38.45 npOPR; 85.67 npAVG  
+   **Alliance:** Winning alliance; 1st Pick of Wolfpack Machina (18438)  
+   **Playoffs:** Won all three; 252–96; 174–121; 202–57  
    **Awards:** Think Award Winning alliance
 
 [Previous season, 2025–26, our second · **DECODE** · Our second season: Sustain Award and a trip to States. · See how we built it](https://mercury26413.org/seasons/2025-2026.html)
@@ -332,8 +332,8 @@ Our second season: Sustain Award and a trip to States.
 
 ![CAD render of Mercury’s DECODE robot with its intake, transfer, and turret shooter](https://mercury26413.org/images/decode-robot-cad.webp)
 
-**Season:** 2025–26, our second  
-**Ryken RoboBowl, Dec 14, 2025:** Winning alliance, 1st pick  
+**Season:** 2025–26; 2nd Season  
+**Ryken RoboBowl, Dec 14, 2025:** Winning alliance; 1st Pick  
 **WNEU Qualifier, Jan 24, 2026:** Sustain Award  
 **Mar 15, 2026:** MA State Championship
 
@@ -354,9 +354,9 @@ GNCE Mercury, FTC 26413 · DECODE, 2025–26
 **How it scores:** Intakes, transfers, and shoots from a turret that tracks the goal  
 **Chassis:** Parallel plate (V3)  
 **Intake:** Compliant gecko-wheel bar  
-**Transfer:** Custom rails, 0.34 s  
+**Transfer:** Custom rails; 0.34 s  
 **Shooter:** Flywheel on a lazy-susan turret  
-**Vision:** Limelight, PD tracking  
+**Vision:** Limelight; PD tracking  
 **Autonomous:** 12 balls
 
 From our 2025–26 engineering portfolio; the autonomous count is from our 2026–27 sponsorship package
@@ -465,7 +465,7 @@ Our code is organized into subsystems, and we tune our turret, flywheel, and aut
 
    ![GNCE Mercury team with our robot at the Ryken RoboBowl, advancing to the Massachusetts Championship](https://mercury26413.org/images/team.webp)
 
-   **Alliance:** Winning alliance, 1st pick  
+   **Alliance:** Winning alliance; 1st Pick  
    **Awards:** Winning alliance
 
 [Previous season, 2024–25 · **INTO THE DEEP** · Our rookie season: an evolving robot built to collect samples and hang specimens. · See how we built it](https://mercury26413.org/seasons/2024-2025.html) · [This season, 2026–27 · **BIOBUZZ** · Our third season, now in progress, with The Hornet. · Follow the build](https://mercury26413.org/seasons/2026-2027.html)
@@ -482,8 +482,8 @@ Our rookie season: an evolving robot built to collect samples and hang specimens
 
 ![Mercury’s Into the Deep robot with an extending intake and specimen lift](https://mercury26413.org/images/into-the-deep-robot-cut.webp)
 
-**Season:** 2024–25, our rookie season  
-**WNEU Qualifier, Feb 23, 2025:** Think Award, made playoffs
+**Season:** 2024–25; Rookie Season  
+**WNEU Qualifier, Feb 23, 2025:** Think Award; Made playoffs
 
 - [The robot](https://mercury26413.org/seasons/2024-2025.html#robot)
 - [How the robot changed](https://mercury26413.org/seasons/2024-2025.html#changes)
@@ -503,7 +503,7 @@ GNCE Mercury, FTC 26413 · INTO THE DEEP, 2024–25
 **Intake:** Extending claw with wrist  
 **Scoring:** Specimen lift and gripper  
 **Lift drive:** 1:28 worm gear  
-**Autonomous plan:** Score, collect, hand off, park
+**Autonomous plan:** Score; Collect; Hand off; Park
 
 From our Into the Deep portfolio
 
@@ -1034,7 +1034,7 @@ We design, build, wire, and program a new robot every season.
 
 - **Think Award**  
   WNEU Qualifier, Feb 23, 2025
-- **Winning alliance, 1st pick**  
+- **Winning alliance; 1st Pick**  
   Ryken RoboBowl Qualifier, Dec 14, 2025
 - **Sustain Award**  
   WNEU Qualifier, Jan 24, 2026
