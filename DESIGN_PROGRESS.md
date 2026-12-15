@@ -1428,3 +1428,5 @@ The scratchpad test scripts (`itest5.js`, `mb1.js`, `mb2.js`, `viewerfit.js`, `l
 `cscan.js`, `kbd.js`, `rm.js`, `labelpx.js`, round 10's `contrast.js`, `states.js` and `verify10.sh`, and for the
 opening `stepflight.js`, `optime.js` and `perf_open.js`) live outside the repo and won't survive a new session.
 Recreate them from the checks listed under "Latest verification" if needed.
+
+- 2026-12-14: V1.5 photos of The Hornet replace the V1 photos on the BIOBUZZ page, the WNEU news post and the home news card (the dark photo is the main one; the pollen photo is second; the photo with GNCE Organized Anarchy has its own caption). Still V1: the cut-out robot in the home lineup, the Seasons list, the BIOBUZZ page head and the DECODE pager (needs a V1.5 cut-out).
