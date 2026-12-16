@@ -18,7 +18,7 @@ Our alliance with Wolfpack Machina at WNEU Qualifier 1 ranked 10th in the world 
 
 Together we scored 252 points without penalties in one match: 51 in autonomous and 201 in teleop.
 
-[Read about WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
+[Watch our 252-point match](https://www.youtube.com/watch?v=mb5x_G9xjWM) · [Read about WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
 
 ## Winning alliance and Think Award at WNEU Qualifier 1
 
@@ -30,7 +30,7 @@ Electrical problems held us back in our first four qualification matches. We kep
 
 We finished qualification 4th with a 4-2 record. Our alliance with Wolfpack Machina (18438) won all three playoff matches, 252–96, 174–121 and 202–57, and we also took home the Think Award.
 
-[See every match](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13)
+[Watch our 252-point match](https://www.youtube.com/watch?v=mb5x_G9xjWM) · [See every match](https://mercury26413.org/seasons/2026-2027.html#event-2026-12-13)
 
 ## Thank you, Latent Tech
 

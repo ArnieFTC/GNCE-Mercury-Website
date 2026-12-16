@@ -153,6 +153,8 @@ Dec 14, 2026 · Competition
 
 Our alliance with Wolfpack Machina at WNEU Qualifier 1 ranked 10th in the world on FTSee’s Global Best Duo by Region list for week 13, representing Massachusetts.
 
+[Watch our 252-point match](https://www.youtube.com/watch?v=mb5x_G9xjWM)
+
 Dec 13, 2026 · Competition
 
 ### [Winning alliance and Think Award at WNEU Qualifier 1](https://mercury26413.org/news.html#wneu-qualifier-1)
