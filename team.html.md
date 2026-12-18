@@ -179,8 +179,8 @@ CAD · Game Strategy
 ## Mentors
 
 - ![Anson Su](https://mercury26413.org/images/team/anson-su.webp) · **Anson Su** · GNCE Onyx 37122
-- ![Ethan Zhang](https://mercury26413.org/images/team/ethan-zhang.webp) · **Ethan Zhang** · GNCE Onyx 37122
-- ![Dohun Kim](https://mercury26413.org/images/team/dohun-kim.webp) · **Dohun Kim** · GNCE Mentor; Horizon 39596
+- ![Ethan Zhang](https://mercury26413.org/images/team/ethan-zhang-2.webp) · **Ethan Zhang** · GNCE Onyx 37122
+- ![Dohun Kim](https://mercury26413.org/images/team/dohun-kim-2.webp) · **Dohun Kim** · GNCE Mentor; Horizon 39596
 - ![Felix Dschung](https://mercury26413.org/images/team/felix-dschung.webp) · **Felix Dschung** · GNCE Mentor
 
 ## We recruit new members every season
