@@ -181,19 +181,19 @@ CAD · Game Strategy
 - ![Anson Su](https://mercury26413.org/images/team/anson-su.webp)**Anson Su**GNCE Onyx 37122
 
   **Background:** CAD designer and lead builder; GNCE Diamond 22489; Worlds and 2× MTI team  
-  **Helps with:** CAD
+  **Helps with:** CAD review
 - ![Ethan Zhang](https://mercury26413.org/images/team/ethan-zhang-2.webp)**Ethan Zhang**GNCE Onyx 37122
 
   **Background:** CAD designer; GNCE Diamond 22489; Worlds and 2× MTI team  
-  **Helps with:** CAD; Portfolio
+  **Helps with:** CAD review; Portfolio
 - ![Dohun Kim](https://mercury26413.org/images/team/dohun-kim-2.webp)**Dohun Kim**GNCE Mentor; Horizon 36596
 
   **Background:** Lead coder and CAD designer; GNCE Diamond 22489; Worlds and 2× MTI team  
-  **Helps with:** CAD
+  **Helps with:** CAD review
 - ![Felix Dschung](https://mercury26413.org/images/team/felix-dschung.webp)**Felix Dschung**GNCE Mentor
 
   **Background:** Lead CAD designer; GNCE Diamond 22489; Worlds and 2× MTI team  
-  **Helps with:** CAD; Portfolio
+  **Helps with:** CAD review; Portfolio
 
 ## We recruit new members every season
 
