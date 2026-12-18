@@ -658,6 +658,11 @@ figcaption { font-size: 0.875rem; color: var(--steel); margin-top: 12px; line-he
 .band--grey .coaches li { background: var(--paper); }
 .coaches b { display: block; font-weight: 600; font-size: 1.125rem; }
 .coaches span { color: var(--steel); font-size: var(--fs-sm); }
+.coaches span span { color: inherit; font-size: inherit; }
+.coaches--photo li { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px; align-content: center; padding: 14px 16px; }
+.coaches--photo img { grid-row: 1 / span 2; align-self: center; width: 64px; height: 80px; object-fit: cover; border-radius: var(--r-sm); background: var(--alu); }
+.coaches--photo b { align-self: end; }
+.coaches--photo span { align-self: start; }
 
 @media (max-width: 559px) {
   .captain img { width: min(100%, 200px); }
@@ -2082,3 +2087,4 @@ body[data-page="seasons"]:not([data-livery]) .page-band ::selection { background
    coaches close the members band, before the call to join that ends the page. */
 @media (min-width: 900px) { .members { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .coaches-block { margin-top: clamp(64px, 7vw, 104px); }
+.coaches-block + .coaches-block { margin-top: clamp(40px, 5vw, 64px); }

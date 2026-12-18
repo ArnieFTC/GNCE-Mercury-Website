@@ -1,12 +1,12 @@
 ---
 title: "Team | GNCE Mercury"
-description: "Meet the students and coaches of GNCE Mercury, FTC team 26413 from Weston, MA."
+description: "Meet the students, mentors and coaches of GNCE Mercury, FTC team 26413 from Weston, MA."
 url: https://mercury26413.org/team.html
 ---
 
 # The team
 
-9 students and 4 coaches from Weston, MA.
+9 students and 4 coaches from Weston, MA, and 4 mentors.
 
 ## Team mission
 
@@ -169,12 +169,19 @@ CAD · Game Strategy
 
 > If at first you don’t succeed, use a little duct tape.
 
-## Mentors & coaches
+## Coaches
 
-- **Cary Gumbert** · Coach / mentor
-- **Chris de la Rosa** · Coach / mentor
-- **Ken Huang** · Coach / mentor
-- **Tiao Xie** · Coach / mentor
+- **Cary Gumbert** · Coach
+- **Chris de la Rosa** · Coach
+- **Ken Huang** · Coach
+- **Tiao Xie** · Coach
+
+## Mentors
+
+- ![Anson Su](https://mercury26413.org/images/team/anson-su.webp) · **Anson Su** · GNCE Onyx 37122
+- ![Ethan Zhang](https://mercury26413.org/images/team/ethan-zhang.webp) · **Ethan Zhang** · GNCE Onyx 37122
+- ![Dohun Kim](https://mercury26413.org/images/team/dohun-kim.webp) · **Dohun Kim** · GNCE Mentor; Horizon 39596
+- ![Felix Dschung](https://mercury26413.org/images/team/felix-dschung.webp) · **Felix Dschung** · GNCE Mentor
 
 ## We recruit new members every season
 

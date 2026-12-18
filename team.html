@@ -6,11 +6,11 @@
   <script>/* page entrance where cross-page view transitions are missing (css/style.css "Page transitions") */
   (function (d) { try { if (!("onpagereveal" in window)) d.classList.add("page-enter"); } catch (e) {} })(document.documentElement);</script>
   <title>Team | GNCE Mercury</title>
-  <meta name="description" content="Meet the students and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.">
+  <meta name="description" content="Meet the students, mentors and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="GNCE Mercury">
   <meta property="og:title" content="Team | GNCE Mercury">
-  <meta property="og:description" content="Meet the students and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.">
+  <meta property="og:description" content="Meet the students, mentors and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.">
   <meta property="og:url" content="https://mercury26413.org/team.html">
   <meta property="og:image" content="https://mercury26413.org/images/logo-mark.png">
   <meta property="og:image:alt" content="GNCE Mercury logo">
@@ -104,7 +104,7 @@
         "@id": "https://mercury26413.org/team.html#webpage",
         "url": "https://mercury26413.org/team.html",
         "name": "Team | GNCE Mercury",
-        "description": "Meet the students and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.",
+        "description": "Meet the students, mentors and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.",
         "inLanguage": "en-US",
         "isPartOf": {
           "@id": "https://mercury26413.org/#website"
@@ -142,7 +142,7 @@
   </script>
   <!-- agent:end -->
   <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=237">
+  <link rel="stylesheet" href="css/style.css?v=238">
   <link rel="expect" href="#mercury-ready" blocking="render">
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -155,7 +155,7 @@
     <div class="band band--stage page-band">
       <div class="page-head container">
         <h1>The team</h1>
-        <p class="lead">9 students and 4 coaches from Weston, MA.</p>
+        <p class="lead">9 students and 4 coaches from Weston, MA, and 4 mentors.</p>
       </div>
     </div>
 
@@ -348,18 +348,30 @@
           </article>
           -->
         </div>
-        <!-- MENTORS AND COACHES: one <li> per adult: <b> the name, <span> the role. They close the members band
-             (round 11): the people of the team in one place, then the call to join that ends the page. -->
+        <!-- COACHES AND MENTORS: one <li> per person: <b> the name, <span> the role. Mentors (Arnie, 2026-12-17) also
+             have a small photo (images/team/, 4:5). They close the members band (round 11): the people of the team
+             in one place, then the call to join that ends the page. -->
         <section class="coaches-block" aria-labelledby="coaches-title">
           <div class="section-head">
-            <h2 id="coaches-title">Mentors &amp;&nbsp;coaches</h2>
+            <h2 id="coaches-title">Coaches</h2>
           </div>
           <ul class="coaches">
-          <li><b>Cary Gumbert</b><span>Coach / mentor</span></li>
-          <li><b>Chris de la Rosa</b><span>Coach / mentor</span></li>
-          <li><b>Ken Huang</b><span>Coach / mentor</span></li>
-          <li><b>Tiao Xie</b><span>Coach / mentor</span></li>
-        </ul>
+            <li><b>Cary Gumbert</b><span>Coach</span></li>
+            <li><b>Chris de la Rosa</b><span>Coach</span></li>
+            <li><b>Ken Huang</b><span>Coach</span></li>
+            <li><b>Tiao Xie</b><span>Coach</span></li>
+          </ul>
+        </section>
+        <section class="coaches-block" aria-labelledby="mentors-title">
+          <div class="section-head">
+            <h2 id="mentors-title">Mentors</h2>
+          </div>
+          <ul class="coaches coaches--photo">
+            <li><img src="images/team/anson-su.webp" width="174" height="218" loading="lazy" alt="Anson Su"><b>Anson Su</b><span><span translate="no">GNCE Onyx</span> 37122</span></li>
+            <li><img src="images/team/ethan-zhang.webp" width="137" height="171" loading="lazy" alt="Ethan Zhang"><b>Ethan Zhang</b><span><span translate="no">GNCE Onyx</span> 37122</span></li>
+            <li><img src="images/team/dohun-kim.webp" width="149" height="186" loading="lazy" alt="Dohun Kim"><b>Dohun Kim</b><span>GNCE Mentor; <span translate="no">Horizon</span> 39596</span></li>
+            <li><img src="images/team/felix-dschung.webp" width="150" height="187" loading="lazy" alt="Felix Dschung"><b>Felix Dschung</b><span>GNCE Mentor</span></li>
+          </ul>
         </section>
       </div>
     </section>

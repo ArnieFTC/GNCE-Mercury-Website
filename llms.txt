@@ -12,7 +12,7 @@ Every page is also available as Markdown: add `.md` to a page's `.html` address 
 ## Main pages
 
 - [GNCE Mercury | FTC 26413](https://mercury26413.org/index.html.md): GNCE Mercury, FIRST Tech Challenge team 26413 from Weston, MA. 3 seasons, 3 robots, and the partners who make them possible.
-- [Team | GNCE Mercury](https://mercury26413.org/team.html.md): Meet the students and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.
+- [Team | GNCE Mercury](https://mercury26413.org/team.html.md): Meet the students, mentors and coaches of GNCE Mercury, FTC team 26413 from Weston, MA.
 - [News | GNCE Mercury](https://mercury26413.org/news.html.md): News from GNCE Mercury, FTC team 26413: thank-yous to our sponsors and updates from the team.
 - [Sponsor us | GNCE Mercury](https://mercury26413.org/partners.html.md): Sponsor GNCE Mercury, FTC team 26413 from Weston, MA: four tiers from $500 to $7,500 and up per season, the season budget, and how to reach Margaret, our head of sponsorship.
 - [Contact | GNCE Mercury](https://mercury26413.org/contact.html.md): Contact GNCE Mercury about joining, sponsoring, or running an event together.

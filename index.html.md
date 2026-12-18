@@ -82,7 +82,7 @@ Season calendar, oldest first, in Massachusetts (Eastern) time. The next event i
 - Sunday, December 13, 2026: WNEU Qualifier 1
 - Saturday, January 23, 2027: Coastal Current Clash Qualifier
 
-## 9 students and 4 coaches
+## 9 students, 4 coaches and 4 mentors
 
 We design, build, wire, and program one robot each season. Our members have competed at international events and won awards there. In the summer we run a robotics camp, and during the school year we coach Weston’s FIRST LEGO League teams.
 

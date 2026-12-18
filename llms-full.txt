@@ -83,7 +83,7 @@ Season calendar, oldest first, in Massachusetts (Eastern) time. The next event i
 - Sunday, December 13, 2026: WNEU Qualifier 1
 - Saturday, January 23, 2027: Coastal Current Clash Qualifier
 
-## 9 students and 4 coaches
+## 9 students, 4 coaches and 4 mentors
 
 We design, build, wire, and program one robot each season. Our members have competed at international events and won awards there. In the summer we run a robotics camp, and during the school year we coach Weston’s FIRST LEGO League teams.
 
@@ -571,7 +571,7 @@ Our portfolio describes a planned route that scores the starting specimen, moves
 
 # The team
 
-9 students and 4 coaches from Weston, MA.
+9 students and 4 coaches from Weston, MA, and 4 mentors.
 
 ## Team mission
 
@@ -734,12 +734,19 @@ CAD · Game Strategy
 
 > If at first you don’t succeed, use a little duct tape.
 
-## Mentors & coaches
+## Coaches
 
-- **Cary Gumbert** · Coach / mentor
-- **Chris de la Rosa** · Coach / mentor
-- **Ken Huang** · Coach / mentor
-- **Tiao Xie** · Coach / mentor
+- **Cary Gumbert** · Coach
+- **Chris de la Rosa** · Coach
+- **Ken Huang** · Coach
+- **Tiao Xie** · Coach
+
+## Mentors
+
+- ![Anson Su](https://mercury26413.org/images/team/anson-su.webp) · **Anson Su** · GNCE Onyx 37122
+- ![Ethan Zhang](https://mercury26413.org/images/team/ethan-zhang.webp) · **Ethan Zhang** · GNCE Onyx 37122
+- ![Dohun Kim](https://mercury26413.org/images/team/dohun-kim.webp) · **Dohun Kim** · GNCE Mentor; Horizon 39596
+- ![Felix Dschung](https://mercury26413.org/images/team/felix-dschung.webp) · **Felix Dschung** · GNCE Mentor
 
 ## We recruit new members every season
 
