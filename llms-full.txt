@@ -235,7 +235,7 @@ Donations pay for robot parts, competition registration, and travel.
 
 Our third season. Currently in progress.
 
-![CAD render of The Hornet, our BIOBUZZ robot (version 1.5)](https://mercury26413.org/images/hornet-v1-5-cad.webp)
+![CAD render of The Hornet, our BIOBUZZ robot](https://mercury26413.org/images/hornet-cad.webp)
 
 **Season:** 2026–27; 3rd Season  
 **Robot:** The Hornet; Version 1.5
