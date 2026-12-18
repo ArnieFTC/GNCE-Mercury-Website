@@ -663,6 +663,11 @@ figcaption { font-size: 0.875rem; color: var(--steel); margin-top: 12px; line-he
 .coaches--photo img { grid-row: 1 / span 2; align-self: center; width: 64px; height: 80px; object-fit: cover; border-radius: var(--r-sm); background: var(--alu); }
 .coaches--photo b { align-self: end; }
 .coaches--photo span { align-self: start; }
+.coaches--photo li { align-content: start; }
+.coaches--photo dl { grid-column: 1 / -1; display: grid; gap: 10px; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--box-line); font-size: var(--fs-sm); }
+.coaches--photo dt { color: var(--steel); font-size: 0.8125rem; }
+.coaches--photo dd { margin: 0; }
+.coaches--photo dd span { color: inherit; font-size: inherit; }
 
 @media (max-width: 559px) {
   .captain img { width: min(100%, 200px); }
